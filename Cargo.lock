@@ -3,5 +3,13 @@
 version = 4
 
 [[package]]
+name = "front_desk"
+version = "0.1.0"
+
+[[package]]
 name = "hello_rust"
+version = "0.1.0"
+
+[[package]]
+name = "parcel_label"
 version = "0.1.0"

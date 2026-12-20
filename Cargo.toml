@@ -4,4 +4,6 @@
 resolver = "3"
 members = [
     "00_hello_rust",
+    "01_parcel_label",
+    "02_front_desk",
 ]
