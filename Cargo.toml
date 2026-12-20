@@ -1,0 +1,7 @@
+# One workspace = one `target/` folder and one project in your IDE.
+# Every new lesson: `cargo new NN_name`, then add it to `members`.
+[workspace]
+resolver = "3"
+members = [
+    "00_hello_rust",
+]

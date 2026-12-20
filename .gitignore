@@ -1,0 +1,11 @@
+# Rust build output
+/target
+**/target
+
+# IDE (RustRover / IntelliJ / VS Code)
+.idea/
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
